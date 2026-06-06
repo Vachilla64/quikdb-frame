@@ -1,0 +1,5 @@
+{
+  "buildCommand": "go build -o app",
+  "startCommand": "./app",
+  "envVars": {}
+}
